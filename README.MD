@@ -115,14 +115,14 @@ Construimos soluciones digitales reales desde preparatoria. Equipo joven, proyec
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=TU_USERNAME&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_radius=12&hide_border=false&border_color=7C3AED"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USERNAME&layout=compact&langs_count=8&theme=tokyonight&border_radius=12&hide_border=false&border_color=7C3AED"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=NoeGlz&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_radius=12&hide_border=false&border_color=7C3AED"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NoeGlz&layout=compact&langs_count=8&theme=tokyonight&border_radius=12&hide_border=false&border_color=7C3AED"/>
 
 </div>
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=TU_USERNAME&theme=tokyonight&border_radius=12&border=7C3AED&fire=F59E0B&ring=7C3AED)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=NoeGlz&theme=tokyonight&border_radius=12&border=7C3AED&fire=F59E0B&ring=7C3AED)](https://git.io/streak-stats)
 
 </div>
 
